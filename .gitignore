@@ -1,10 +1,18 @@
 # Runtime data – vytvoří si je aplikace sama (data/*.json se při prvním spuštění dogenerují)
 data/users.json
 data/orders/
+data/sessions/
 data/orders_index.json
 data/mail.log
 data/*.lock
 data/*.tmp
+
+# Next.js / Node
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
 
 # Lokální soubory
 .env
