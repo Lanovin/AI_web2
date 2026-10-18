@@ -1,0 +1,24 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Chraň soubory se zdrojovými kódy a daty
+    RewriteRule ^(data|src|templates|dev|_originaly)(/|$) - [F,L]
+    RewriteRule ^config\.php$ - [F,L]
+    # Statické soubory obsluhuj přímo
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^(assets|uploads)/ - [L]
+    # Vše ostatní jde přes index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(jpg|jpeg|png|webp|svg|css|js|woff2?)$">
+        Header set Cache-Control "public, max-age=604800"
+    </FilesMatch>
+</IfModule>
+
+php_value upload_max_filesize 20M
+php_value post_max_size 25M

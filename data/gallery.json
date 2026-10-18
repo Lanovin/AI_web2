@@ -1,0 +1,128 @@
+[
+    {
+        "id": "g_1",
+        "image": "uploads/photos/vinobrani-2024.jpg",
+        "thumb": "uploads/thumbs/vinobrani-2024.jpg",
+        "caption": "Vinobraní 2024",
+        "sort": 0
+    },
+    {
+        "id": "g_2",
+        "image": "uploads/photos/vinohrad-podzim.jpg",
+        "thumb": "uploads/thumbs/vinohrad-podzim.jpg",
+        "caption": "Vinohrad na podzim",
+        "sort": 1
+    },
+    {
+        "id": "g_3",
+        "image": "uploads/photos/zrale-hrozny.jpg",
+        "thumb": "uploads/thumbs/zrale-hrozny.jpg",
+        "caption": "Zralé hrozny před sběrem",
+        "sort": 2
+    },
+    {
+        "id": "g_4",
+        "image": "uploads/photos/sber-hroznu.jpg",
+        "thumb": "uploads/thumbs/sber-hroznu.jpg",
+        "caption": "Sběr hroznů",
+        "sort": 3
+    },
+    {
+        "id": "g_5",
+        "image": "uploads/photos/vchod-do-sklepa.jpg",
+        "thumb": "uploads/thumbs/vchod-do-sklepa.jpg",
+        "caption": "Vchod do sklepa",
+        "sort": 4
+    },
+    {
+        "id": "g_6",
+        "image": "uploads/photos/modre-hrozny.jpg",
+        "thumb": "uploads/thumbs/modre-hrozny.jpg",
+        "caption": "Modré hrozny",
+        "sort": 5
+    },
+    {
+        "id": "g_7",
+        "image": "uploads/photos/jaro-ve-vinici.jpg",
+        "thumb": "uploads/thumbs/jaro-ve-vinici.jpg",
+        "caption": "Jaro ve vinici",
+        "sort": 6
+    },
+    {
+        "id": "g_8",
+        "image": "uploads/photos/nase-odrudy.jpg",
+        "thumb": "uploads/thumbs/nase-odrudy.jpg",
+        "caption": "Naše odrůdy",
+        "sort": 7
+    },
+    {
+        "id": "g_9",
+        "image": "uploads/photos/degustace-stul.jpg",
+        "thumb": "uploads/thumbs/degustace-stul.jpg",
+        "caption": "Degustační stůl",
+        "sort": 8
+    },
+    {
+        "id": "g_10",
+        "image": "uploads/photos/prace-ve-sklepe.jpg",
+        "thumb": "uploads/thumbs/prace-ve-sklepe.jpg",
+        "caption": "Práce ve sklepě",
+        "sort": 9
+    },
+    {
+        "id": "g_11",
+        "image": "uploads/photos/rez-revy-1.jpg",
+        "thumb": "uploads/thumbs/rez-revy-1.jpg",
+        "caption": "Zimní řez révy",
+        "sort": 10
+    },
+    {
+        "id": "g_12",
+        "image": "uploads/photos/dvur-vinarstvi.jpg",
+        "thumb": "uploads/thumbs/dvur-vinarstvi.jpg",
+        "caption": "Dvůr vinařství",
+        "sort": 11
+    },
+    {
+        "id": "g_13",
+        "image": "uploads/photos/hrozny-ve-vinici.jpg",
+        "thumb": "uploads/thumbs/hrozny-ve-vinici.jpg",
+        "caption": "Hrozny ve vinici",
+        "sort": 12
+    },
+    {
+        "id": "g_14",
+        "image": "uploads/photos/listy-revy.jpg",
+        "thumb": "uploads/thumbs/listy-revy.jpg",
+        "caption": "Listy révy",
+        "sort": 13
+    },
+    {
+        "id": "g_15",
+        "image": "uploads/photos/u-reky.jpg",
+        "thumb": "uploads/thumbs/u-reky.jpg",
+        "caption": "U řeky za vinicí",
+        "sort": 14
+    },
+    {
+        "id": "g_16",
+        "image": "uploads/photos/rez-revy-2.jpg",
+        "thumb": "uploads/thumbs/rez-revy-2.jpg",
+        "caption": "Řez révy",
+        "sort": 15
+    },
+    {
+        "id": "g_17",
+        "image": "uploads/photos/vinobrani-2020.jpg",
+        "thumb": "uploads/thumbs/vinobrani-2020.jpg",
+        "caption": "Vinobraní 2020",
+        "sort": 16
+    },
+    {
+        "id": "g_18",
+        "image": "uploads/photos/pred-sklepem.jpg",
+        "thumb": "uploads/thumbs/pred-sklepem.jpg",
+        "caption": "Před sklepem",
+        "sort": 17
+    }
+]

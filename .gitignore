@@ -1,4 +1,14 @@
-.next/
-node_modules/
-npm-debug.log*
+# Runtime data – vytvoří si je aplikace sama (data/*.json se při prvním spuštění dogenerují)
+data/users.json
+data/orders/
+data/orders_index.json
+data/mail.log
+data/*.lock
+data/*.tmp
+
+# Lokální soubory
+.env
 .env.local
+*.log
+.DS_Store
+Thumbs.db
