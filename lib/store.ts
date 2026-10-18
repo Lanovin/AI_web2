@@ -63,6 +63,14 @@ export const Store = {
     const dir = Store.dir();
     fs.mkdirSync(path.join(dir, 'orders'), { recursive: true });
     fs.mkdirSync(path.join(dir, 'sessions'), { recursive: true });
+    // Disk jen pro čtení (Vercel): data z repozitáře zkopírujeme do zapisovatelného /tmp
+    const seed = config.seed_data_dir;
+    if (path.resolve(seed) !== path.resolve(dir) && fs.existsSync(seed)) {
+      for (const f of fs.readdirSync(seed)) {
+        if (!f.endsWith('.json') || fs.existsSync(path.join(dir, f))) continue;
+        try { fs.copyFileSync(path.join(seed, f), path.join(dir, f)); } catch { /* nic */ }
+      }
+    }
     if (!fs.existsSync(Store.path('settings'))) Store.write('settings', defaultSettings());
     if (!fs.existsSync(Store.path('products'))) Store.write('products', defaultProducts());
     if (!fs.existsSync(Store.path('gallery'))) Store.write('gallery', defaultGallery());

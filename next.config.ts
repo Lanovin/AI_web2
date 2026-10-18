@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   reactStrictMode: false,
   poweredByHeader: false,
   serverExternalPackages: ['sharp'],
+  // Data a fotky se čtou za běhu – ať jsou součástí serverless balíčku (Vercel)
+  outputFileTracingIncludes: { '/**/*': ['./data/*.json', './uploads/**/*'] },
   experimental: {
     // Proxy bufferuje tělo požadavku – nahrávání fotek až 25 MB
     proxyClientMaxBodySize: '30mb',
